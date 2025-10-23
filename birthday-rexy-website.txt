@@ -1,0 +1,8 @@
+birthday-rexy-website/
+│
+├── index.html
+├── images/
+│    ├── turtle.png
+│    └── panda.png
+└── audio/
+     └── romantic.mp3
